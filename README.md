@@ -7,7 +7,7 @@ university presses run on.
 <!-- plugins:start -->
 | Plugin | What it does | For | 3.1 | 3.2 | 3.3 | 3.4 | 3.5 | Latest |
 | :-- | :-- | :-- | :-: | :-: | :-: | :-: | :-: | :-- |
-| [citations](https://github.com/RBoelter/citations) | Scopus and Crossref citations plugin | OJS | ✓ | ✓ | ✓ | ✓ | ✓ | [3.5.0.2](https://github.com/RBoelter/citations/releases/tag/v3_5_0-2) · 2026-09 |
+| [citations](https://github.com/RBoelter/citations) | Scopus and Crossref citations plugin | OJS | ✓ | ✓ | ✓ | ✓ | ✓ | [3.5.0.3](https://github.com/RBoelter/citations/releases/tag/v3_5_0-3) · 2026-12 |
 | [mostViewed](https://github.com/RBoelter/mostViewed) | Most viewed articles plugin | OJS | ✓ | ✓ | ✓ |  |  | [3.2.0.1](https://github.com/RBoelter/mostViewed/releases/tag/v3_2_0-1) · 2020-11 |
 | [announcementsBlock](https://github.com/RBoelter/announcementsBlock) | Sidebar block plugin that shows the latest announcements | OJS, OMP, OPS | ✓ | ✓ | ✓ | ✓ | ✓ | [3.5.0.1](https://github.com/RBoelter/announcementsBlock/releases/tag/v3_5_0-1) · 2026-09 |
 | [socialFeedBlock](https://github.com/RBoelter/socialFeedBlock) | Mastodon and Bluesky sidebar block | OJS |  |  |  |  | ✓ | [3.5.0.0](https://github.com/RBoelter/socialFeedBlock/releases/tag/v3_5_0-0) · 2026-09 |
