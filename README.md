@@ -10,7 +10,7 @@ university presses run on.
 | [citations](https://github.com/RBoelter/citations) | Scopus and Crossref citations plugin | OJS | ✓ | ✓ | ✓ | ✓ | ✓ | [3.5.0.3](https://github.com/RBoelter/citations/releases/tag/v3_5_0-3) · 2026-12 |
 | [mostViewed](https://github.com/RBoelter/mostViewed) | Most viewed articles plugin | OJS | ✓ | ✓ | ✓ |  |  | [3.2.0.1](https://github.com/RBoelter/mostViewed/releases/tag/v3_2_0-1) · 2020-11 |
 | [announcementsBlock](https://github.com/RBoelter/announcementsBlock) | Sidebar block plugin that shows the latest announcements | OJS, OMP, OPS | ✓ | ✓ | ✓ | ✓ | ✓ | [3.5.0.1](https://github.com/RBoelter/announcementsBlock/releases/tag/v3_5_0-1) · 2026-09 |
-| [socialFeedBlock](https://github.com/RBoelter/socialFeedBlock) | Mastodon and Bluesky sidebar block | OJS |  |  |  |  | ✓ | [3.5.0.0](https://github.com/RBoelter/socialFeedBlock/releases/tag/v3_5_0-0) · 2026-09 |
+| [socialFeedBlock](https://github.com/RBoelter/socialFeedBlock) | Mastodon and Bluesky sidebar block | OJS |  |  |  |  | ✓ | [3.5.0.1](https://github.com/RBoelter/socialFeedBlock/releases/tag/v3_5_0-1) · 2026-12 |
 <!-- plugins:end -->
 <sub>The table rebuilds itself every week from branches and releases. A ✓ means there is a
 `stable-3_X` branch or a release for that OJS line. Issues and pull requests are welcome.</sub>
